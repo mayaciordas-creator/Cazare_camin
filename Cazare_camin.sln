@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cazare_camin", "Cazare_camin.csproj", "{D77FECC3-6884-448D-823E-26E407800016}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D77FECC3-6884-448D-823E-26E407800016}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D77FECC3-6884-448D-823E-26E407800016}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D77FECC3-6884-448D-823E-26E407800016}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D77FECC3-6884-448D-823E-26E407800016}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {98A8F80B-6D34-4732-B407-1FCEE05DCE1D}
+	EndGlobalSection
+EndGlobal
